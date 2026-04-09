@@ -66,6 +66,7 @@ print(res.json())
 2. Seleccionar el repo (Render detecta `render.yaml`).
 3. Deploy.
 4. Probar:
-   - `https://TU-URL.onrender.com/`
-   - `https://TU-URL.onrender.com/predict?...`
+   - `https://team-challenge-model-api-n73t.onrender.com/`
+   - `https://team-challenge-model-api-n73t.onrender.com/predict?sepal_length=5.1&sepal_width=3.5&petal_length=1.4&petal_width=0.2`
+   - `https://team-challenge-model-api-n73t.onrender.com/version`
 
